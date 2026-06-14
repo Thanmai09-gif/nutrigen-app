@@ -1,0 +1,12 @@
+.venv/
+venv/
+checkpoints/
+Depth-Anything-V2/
+__pycache__/
+*.pth
+*.pyc
+.DS_Store
+.env
+foods.json
+*.vis.jpg
+*.log
